@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7BC8A4;
+  --color-secondary: #A8D8EA;
+  --color-background: #FFFDF8;
+  --color-accent: #FFD6A5;
+  --color-success: #6BCB77;
+  --color-warning: #F9C74F;
+  --color-emergency: #FF6B6B;
+  --color-text-main: #2D3748;
+  --color-card-bg: #FFFFFF;
+}
+
+/* Custom scrollbar utility variables and helpers */
+@layer utilities {
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: rgba(123, 200, 164, 0.02);
+    border-radius: 9999px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: rgba(123, 200, 164, 0.15);
+    border-radius: 9999px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: rgba(123, 200, 164, 0.3);
+    border-radius: 9999px;
+  }
+}
+
+/* Reset default margin & standard layouts for a premium warm light theme */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFFDF8;
+  color: #2D3748;
+  overflow-x: hidden;
+  font-family: 'Outfit', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Bright mode configurations */
+.light {
+  color-scheme: light;
+}
+
+/* Smooth layout elasticity transitions */
+button, a {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom premium card drop shadows */
+.shadow-premium {
+  box-shadow: 0 10px 30px -10px rgba(123, 200, 164, 0.08), 0 1px 3px rgba(123, 200, 164, 0.03);
+}
+.shadow-premium-hover:hover {
+  box-shadow: 0 20px 40px -15px rgba(123, 200, 164, 0.15), 0 2px 8px rgba(123, 200, 164, 0.04);
+}
